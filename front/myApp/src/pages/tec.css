@@ -1,0 +1,157 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.TecSec1 p{
+    color: rgba(41, 45, 51, 1);
+}
+.TecSec1{
+    height: 366px;
+    width: 100vw;
+    background-image: url(imgs/bgTC.png);
+    padding-top: 50px;
+    padding-left: 240px;
+}
+.TecSec1 h1{
+    font-size: 80px;
+    font-weight: 400;
+    line-height: 120%;
+    color: rgba(255, 255, 255, 1);
+    margin-top: 30px;
+}
+
+.TecSec1 p{
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 160%;
+    color: rgba(255, 255, 255, 1);
+    margin-top: 20px;
+}
+.bigSec{
+    height: 2146px;
+    width: 1440px; 
+    margin-left: 240px;
+    margin-top: 100px;
+    display: flex;
+    justify-content: space-between;
+}
+.p1BigTC{
+    height: 100px;
+    width: 100px;
+    
+}
+.buts{
+    width: 480px; 
+}
+.rightTec {
+    width: 960px;
+    height: 2146px; 
+}
+.buts{
+    width: 230px;
+    height: 96px; 
+}
+.buts p{
+    color: rgba(130, 138, 153, 1);
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 160%;
+}
+.butvk{
+    width: 230px;
+    margin-top: 20px;
+    height: 50px; 
+}
+.p1TC1{
+    font-size: 36px;
+    line-height: 160%;
+    font-weight: 400;
+}
+.p2TC{
+    margin-top: 20px;
+    font-size: 17.5px;
+    line-height: 160%;
+    font-weight: 400;
+}
+.p1TC1{
+    margin-top: 20px;
+    font-size: 28px;
+    line-height: 160%;
+    font-weight: 400;
+}
+.BigPhTC{
+    width: 960px;
+    height: 550px;
+    margin-top: 20px;
+}
+.block1TC{
+    width: 960px;
+    height: 176px;
+    margin-top: 20px; 
+}
+.bigTextB1{
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 160%;
+}
+.smalTextB1{
+    width: 960px;
+    height: 124px;
+    gap: 10px;
+    margin-top: 20px;
+}
+.smalText hr{
+width: 16px;
+height: 2px;
+background-color: rgba(92, 142, 229, 1);
+border-color: rgba(92, 142, 229, 1);
+}
+.smalText{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 10px;
+}
+.smalText p{
+    font-weight: 400;
+    line-height: 160%;
+    font-size: 17.5;
+}
+.smalText1 hr
+{
+    margin-top: -20px;
+}
+.bigTextB2{
+    font-weight: 400;
+    font-size: 28px;
+    line-height: 160%;
+    margin-top: 20px;
+}
+.smalTextB2{
+     font-weight: 400;
+    font-size: 17.8px;
+    line-height: 160%;
+    margin-top: 20px;
+}
+.block3{
+    width: 965px;
+    height: 124px;
+margin-top: 20px;
+}
+.block3Text{
+    display: flex;
+    align-items: start;
+    gap: 20px;
+}
+.block3 h6{
+     font-weight: 400;
+    font-size: 17.5px;
+    line-height: 160%;
+    color: rgba(92, 142, 229, 1);
+}
+.block3Text p{
+     font-weight: 400;
+    font-size: 17.5px;
+    line-height: 160%;
+}

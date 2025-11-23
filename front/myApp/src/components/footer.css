@@ -1,0 +1,104 @@
+
+.FooterSec{
+    height: 468px;
+    width: 1920px;
+}
+.logoFooter{
+    display: flex;
+    align-items: center;
+  width: 1920px;
+    height: 120px;
+    padding-left: 240px;
+}
+.kontacts{
+    width: 1250px;
+    padding-left: 150px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.locats{
+    width: 550px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.locat{
+    display: flex;
+     align-items: center;
+     color: rgba(41, 45, 51, 1);
+     justify-content: space-between;
+}
+.locat img{
+    width: 24px;
+    height: 24px;
+}
+.apps{
+    width: 70px;
+    display: flex;
+     align-items: center;
+    justify-content: space-between;
+}
+.apps img{
+    height: 24px;
+    width: 24px;
+}
+.kontacts h3{
+    font-size: 32px;
+    color: rgba(41, 45, 51, 1);
+}
+.linksFoot{
+    padding-top: 50px;
+    display: flex;
+    height: 250px;
+    width: 100%;
+    justify-content: space-evenly;
+}
+
+.linksDivs a{
+    text-decoration: none;
+    color: rgba(41, 45, 51, 1);
+}
+.linksDivs h3{
+    padding-bottom: 20px;
+
+}
+.linksDivs p{
+    text-decoration: none;
+    padding-bottom: 20px;
+    color: rgba(130, 138, 153, 1);
+}
+.linksDivs{
+    height: 100%;
+
+}
+.botLink{
+   width: 93%;
+   padding-left: 240px;
+   display: flex;
+   justify-content: space-between;
+   padding-right: 100px;
+   
+}
+.leftlinks a{
+ text-decoration: none;
+    color: rgba(130, 138, 153, 1);
+}
+.leftlinks{
+    width: 720px;
+    display: flex;
+    justify-content: space-between;
+}
+.rightlinks a{
+    text-decoration: none;
+    color: rgba(130, 138, 153, 1);
+}
+.rightlinks img{
+    margin-left: 10px;
+}
+.FooterSec hr{
+    background-color: rgba(235, 235, 240, 1);
+    width: 1905px;
+    height: 1px;
+    border-color: rgba(235, 235, 240, 1);
+}

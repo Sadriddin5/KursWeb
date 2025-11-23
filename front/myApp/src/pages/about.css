@@ -1,0 +1,237 @@
+@import url('https://fonts.googleapis.com/css2?family=Audiowide&family=Azeret+Mono:ital,wght@0,100..900;1,100..900&family=Bebas+Neue&family=DM+Mono:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&family=Geologica:wght@100..900&family=Monsieur+La+Doulaise&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.SecAbout{
+  width: 100vw;
+  height: 850px;
+}
+.b1SecA{
+    padding-top: 50px;
+    height: 270px;
+    width: 100%;
+    padding-left: 240px;
+    background-color: rgba(240, 242, 245, 1);
+}
+.b1SecA h1{
+    font-family: "Bebas Neue", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 80px;
+  font-weight: 400;
+  line-height: 120%;
+  margin-top: 32px;
+}
+.b1SecA p{    
+    font-family: "Bebas Neue", sans-serif;
+font-size: 14px;
+line-height: 160%;
+font-weight: 400;
+color: rgba(130, 138, 153, 1);
+margin-top: 30px;
+}
+.b2SecA{
+    height: 480px;
+    width: 1440px;
+    margin-top: 100px;
+    margin-left: 240px;
+    justify-content: space-between;
+    display: flex;
+}
+.b2SecA div{
+    padding-top: 50px;
+width: 840px;
+}
+
+.b2SecA h2{
+    font-size: 60px;
+    font-family: "Bebas Neue", sans-serif;
+    font-weight: 400;
+    line-height: 120%;
+    margin-top: 22px;
+}
+.b2SecA p{
+    margin-top: 20px;
+    font-weight: 400;
+    line-height: 160%;
+    color: rgba(130, 138, 153, 1);
+    width: 840px;
+}
+.FooterSecA li{
+border: 1px solid rgba(235, 235, 240, 1);
+}
+.FooterSecA p{
+    color: rgba(41, 45, 51, 1);
+}
+.b3SecA{
+height: 750px;
+width: 1440px;
+
+  margin-left: 240px;
+  margin-top: 150px;
+    justify-content: space-between;
+    display: flex;
+}
+.b3TextSecA{
+    width: 720px;
+    padding-top: 20pxs;
+}
+.b3TextSecA h2{
+    font-size: 60px;
+    font-weight: 400;
+    line-height: 120%;
+    margin-top: 50px;
+    font-family: "Noto Sans";
+    margin-bottom: 50px;
+
+}
+.b3TextSecA hr{
+    margin-top: 50px;
+}
+.b3TextSecA p{
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 160%;
+    font-family: "Noto Sans";
+    color: rgba(130, 138, 153, 1);
+}
+.setkaSecA{
+    height: 130px;
+    width: 670px;
+    margin-top: 50px;
+    justify-content: space-between;
+    display: flex;
+}
+
+.setkaSecA section{
+height: 130px;
+width: 310px;
+}
+
+
+.setka1SecA{
+    height: 30px;
+    display: flex;
+    gap: 20px;
+    margin-bottom:20px;
+}
+.setka1SecA p{
+    width: 260px;
+    color: rgba(41, 45, 51, 1);
+}
+.SecSlider3{
+    margin-top: 150px;
+    height: 944px;
+    width: 100vw;
+}
+.bigTSl3{
+height: 176px;
+width: 600px;
+}
+.bigTSl3 {
+  
+    color: rgba(41, 45, 51, 1);
+    line-height: 120%;
+    margin-left: 240px;
+   
+}
+.bigTSl3 h2{
+    font-size: 60px;
+    font-weight: 400;
+    line-height: 120%;
+}
+.bigTSl3 hr{
+    margin-bottom: 30px;
+}
+.pSlider3{
+    width: 1450px;
+    margin-top: 50px;
+    height: 208px;
+    margin-bottom: 50px;
+    display: flex;
+    justify-content: space-between;
+}
+.pSlider3 p{
+    color: rgba(130, 138, 153, 1);
+    font-weight: 400;
+    line-height: 160%;
+    font-size: 17px;
+    padding: 2px;
+}
+.pSlider3 div{
+    width: 705px;
+    height: 208px;
+}
+.blocSlider3 {
+    margin-top: 300px;
+    height: 490px;
+    width: 100vw;
+overflow: hidden;
+  
+}
+
+
+.slide31Sec7{
+    width: 705px;
+    height: 400px;
+background: 
+     url(imgs/Sec6/slide1Sec7.png);
+  background-size: cover;
+  height: 400px;
+  display: flex;
+  justify-content: center;
+}
+.slide3Sec7{
+    width: 705px;
+    height: 400px;
+background: 
+    url(imgs/Sec6/slideSec7.png);
+  background-size: cover;
+  height: 400px;
+  display: flex;
+  justify-content: center;
+}
+.textSec7{
+    margin-top: 198px;
+    width: 605px;
+    height: 152px;
+}
+.textSec7 h3{
+font-size: 28px;
+font-weight: 400;
+line-height: 160%;
+color: rgba(255, 255, 255, 1)
+}
+.textSec7 p{
+font-size: 16px;
+font-weight: 400;
+line-height: 160%;
+color: rgba(255, 255, 255, 1);
+}
+.butsSec7{
+    margin-top: 30px;
+    height: 60px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.mySwiper2{
+  width: 2930px;
+margin-left: -505px;
+height: 90%;
+}
+.butsForSlider3{
+ padding-left: 1520px;
+    height: 10%;
+    width: 100%;
+}
+.butsForSlider3 button{
+    width: 80px;
+    height: 60px;
+    background-color: rgba(92, 142, 229, 1);
+    border-radius: 0;
+    border-color: rgba(92, 142, 229, 1);
+}

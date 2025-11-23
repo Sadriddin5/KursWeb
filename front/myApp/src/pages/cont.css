@@ -1,0 +1,55 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+.konts{
+    width: 1440px;
+    margin-left: 240px;
+    display: flex;
+    align-items: center;
+    margin-top: 100px;
+    margin-bottom: 100px;
+    justify-content: space-between;
+}
+.konts h3{
+font-size: 48px;
+font-weight: 600;
+line-height: 160%;
+}
+.konts p{
+font-size: 22px;
+font-weight: 400;
+line-height: 160%;
+color: rgba(41, 45, 51, 1);
+}
+.locs{
+    width: 840px;
+    height: 100%;
+    display: flex;
+}
+.loc1{
+    height: 100%;
+    width: 480px;
+    display: flex;
+     font-family: 'Times New Roman', Times, serif;
+
+   gap: 20px;
+}
+.loc{
+     height: 100%;
+     font-family: 'Times New Roman', Times, serif;
+    width: 390px;
+    display: flex;
+    
+   gap: 20px;   
+}
+.konts img{
+    height: 36px;
+    width: 36px;
+}
+.map{
+    margin-left: 240px;
+}

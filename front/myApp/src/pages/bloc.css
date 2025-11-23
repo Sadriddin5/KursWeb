@@ -1,0 +1,55 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.blocs{
+    margin-left: 240px;
+    height: 2120px;
+    width: 1440px;
+display: flex;
+flex-wrap: wrap;
+gap: 30px;
+}
+.b2{
+     width: 705px;
+    height: 400px;
+background: 
+    linear-gradient(
+      rgba(0, 0, 0, 0.6), /* Overlay */  rgba(0, 0, 0, 0.5)),
+    url(imgs/Sec6/slide1Sec7.png);
+  background-size: cover;
+  height: 400px;
+  display: flex;
+  justify-content: center;
+}
+.b1{
+     width: 705px;
+    height: 400px;
+background: 
+    linear-gradient(
+      rgba(0, 0, 0, 0.6), /* Overlay */  rgba(0, 0, 0, 0.5)),
+    url(imgs/Sec6/slideSec7.png);
+  background-size: cover;
+  height: 400px;
+  display: flex;
+  justify-content: center;
+}
+.numsB{
+    margin-top: 50px;
+    border: 1px solid rgba(92, 142, 229, 1);
+    border-color: rgba(92, 142, 229, 1);
+    align-items: center;
+    justify-content: center;
+    height: 50px;
+    width: 230px;
+    display: flex;
+margin-left: 1430px;
+}
+.numsB p{
+    font-size: 16px;
+    margin: 20px;
+    font-weight: 400;
+    line-height: 160%;
+    color: rgba(92, 142, 229, 1);
+}

@@ -1,0 +1,44 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.buttonContakt{
+    height: 100px;
+    width: 100px;
+    
+}
+.ZagCont{
+    width: 1440px;
+    height: 179px;
+    margin-left: 240px;
+}
+.ZagCont h3{
+    font-size: 28px;
+    font-weight: 400;
+    line-height: 160%;
+    margin-bottom: 10px;
+}
+.ZagCont p{
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 160%;
+    color: rgba(130, 138, 153, 1);
+}
+.readMore{
+    width: 166px;
+    height: 26px;
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-between;
+}
+.readMore img{
+    height: 24px;
+    width: 24px;
+}
+.readMore p{
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 160%;
+    color:rgba(92, 142, 229, 1);
+}

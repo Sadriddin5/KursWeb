@@ -1,0 +1,155 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.agH1{
+    padding-top: 50px;
+}
+.Sec2Ch{
+    height: 750px;
+    width: 1440px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-left: 240px;
+
+}
+.mainCh2{
+    width: 720px;
+    height: 658px;
+}
+.mainCh2 h2{
+    margin-top: 30px;
+    font-size: 55px;
+    font-weight: 400;
+    line-height: 120%;
+    color: rgba(41, 45, 51, 1);
+    margin-bottom: 20px;
+}
+.mainCh2 p{
+
+    font-size: 17.5px;
+    font-weight: 400;
+    line-height: 160%;
+    color:rgba(130, 138, 153, 1);
+}
+.sec4Ch{
+    margin-top: 100px;
+    margin-left: 240px;
+    width: 1680px;
+    height: 660px;
+    display: flex;
+}
+.sec4Ch hr{
+    margin-top: 50px;
+}
+.phCh4{
+width: 840px;
+height: 660px;
+}
+.mainCh4 h2{
+    font-size: 60px;
+    line-height: 120%;
+    font-weight: 400;
+    color: rgba(41, 45, 51, 1);
+    margin-top: 30px;
+    margin-bottom: 20px;
+}
+.pCh4{
+    color: rgba(130, 138, 153, 1);
+     font-size: 17.4px;
+    line-height: 160%;
+    font-weight: 400;
+}
+.setkaCh4{
+    width: 670px;
+    height: 164px;
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+.elCh4{
+    width: 310px;
+    height: 26px;
+    display: flex;
+    gap: 20px;
+}
+.elCh4 img{
+    height: 24px;
+    width: 24px;
+}
+.Sec5Ch{
+    padding-top: 50px;
+    width: 1384px;
+    height: 488px;
+    margin-left: 240px;
+    margin-top: 100px;
+    margin-bottom: 50px;
+}
+.Sec5Ch h2{
+    font-size: 60px;
+    line-height: 120%;
+    font-weight: 400;
+    color: rgba(41, 45, 51, 1);
+    margin-top: 30px;
+    margin-bottom: 20px;
+}
+.pCh5{
+    color: rgba(130, 138, 153, 1);
+     font-size: 16.2px;
+    line-height: 160%;
+    font-weight: 400;
+    width: 810px;
+    height: 78px;
+}
+.setkaCh5{
+    margin-top: 50px;
+    width: 1384px;
+    height: 236px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+.elCh5 hr{
+background-color: rgba(92, 142, 229, 1);
+border-color: rgba(92, 142, 229, 1);
+height: 2px;
+width: 16px;
+
+}
+.el2Ch5 hr{
+background-color: rgba(92, 142, 229, 1);
+border-color: rgba(92, 142, 229, 1);
+height: 2px;
+width: 16px;
+margin-top: 10px;
+
+}
+.elCh5{
+    display: flex;
+    height: 26px;
+width: 304px;
+gap: 20px;
+align-items: center;
+}
+.el2Ch5{
+    display: flex;
+height: 52px;
+width: 304px;
+align-items: start;
+gap: 20px;
+}
+.elCh5 p{
+    font-weight: 400;
+color:rgba(41, 45, 51, 1) ;
+    font-size: 16px;
+    line-height: 160%;
+}
+.el2Ch5 p{
+    
+    font-weight: 400;
+color:rgba(41, 45, 51, 1) ;
+    font-size: 16px;
+    line-height: 160%;
+}

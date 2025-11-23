@@ -1,0 +1,153 @@
+@import url('https://fonts.googleapis.com/css2?family=Audiowide&family=Azeret+Mono:ital,wght@0,100..900;1,100..900&family=Bebas+Neue&family=DM+Mono:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&family=Geologica:wght@100..900&family=Monsieur+La+Doulaise&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+*{
+  margin: 0;
+  padding:0;
+  box-sizing: border-box;
+}
+@import url('https://fonts.googleapis.com/css2?family=Audiowide&family=Azeret+Mono:ital,wght@0,100..900;1,100..900&family=Bebas+Neue&family=DM+Mono:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&family=Geologica:wght@100..900&family=Monsieur+La+Doulaise&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+
+body{
+  background-color: white;
+}
+.sec1{
+  height: 870px;
+  width: 1905px;
+background: 
+    linear-gradient(
+      rgba(0, 0, 0, 0.6), /* Overlay */  rgba(0, 0, 0, 0.5)),
+    url(imgs/bg1.jpg);
+  background-size: cover;
+  height: 870px;
+
+}
+
+.block1{
+padding-top: 100px;
+  margin-left: 240px;
+  width: 1080px;
+  height: px;
+}
+.brr{
+  width: 150px;
+  height: 2px;
+  border-color: rgba(92, 142, 229, 1);
+}
+.bigtext{
+  margin-top: 30px;
+  width: 100%;
+  height: 192px;
+  color: rgba(255, 255, 255, 1);
+ 
+}
+.bigtext h1{
+   font-size: 60px;
+  font-family: "Bebas Neue", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+    color: rgba(255, 255, 255, 1);
+}
+.descreption{
+  margin-top: 20px;
+  height: 78px;
+  font-size: 17px;
+    color: rgba(255, 255, 255, 1);
+  width: 720px;
+}
+  
+.about{
+  margin-top: 100px;
+  background-color: rgba(92, 142, 229, 1);
+  width: 313px;
+  height: 76px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+    color: rgba(255, 255, 255, 1);
+}                                       
+footer{
+  margin-left: 240px;
+  height: 168px;
+  width: 1440px;
+  margin-top: 100px;
+
+  border-top: 1px solid rgba(235, 235, 240, 0.2);
+
+}
+li{
+  list-style: none;
+  list-style-type: none;
+  width: 288px;
+  height: 100%;
+    color: rgba(255, 255, 255, 1);
+  padding: 30px;
+    border-right: 1px solid rgba(235, 235, 240, 0.2);
+}
+footer ul{
+  height: 100%;
+  display: flex;
+}
+.li1{
+    border-left: 1px solid rgba(235, 235, 240, 0.2); 
+}
+.sec2{
+  margin-top: 150px;
+  width: 1410px;
+  height: 421px;
+  margin-left: 240px;
+  background-color: white;
+}
+.block2{
+  width: 100%;
+  height: 100%;
+}
+.kortages{
+  height: 267px;
+  width: 100%;
+  display: flex;
+align-items: center;
+justify-content: space-between;
+}
+.kortages li{
+  width: 330px;
+  height:267px ;
+  
+  padding-left: 0;
+}
+.zagalovok{
+  font-size: 28px;
+  color: rgba(41, 45, 51, 1);
+}
+.scheme{
+  height: 104px;
+  width: 700px;
+  font-size: 60px;
+  color:rgba(41, 45, 51, 1)
+}
+.scheme hr{
+  width: 150px;
+  height: 2px;
+border-color: rgba(92, 142, 229, 1);
+}
+.scheme p{
+  margin-top: 10px;
+  font-family: "Bebas Neue", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+.nums{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: rgba(92, 142, 229, 1);
+    font-family: "Bebas Neue", sans-serif;
+}
+.nums hr{
+  width: 240px;
+  height: 1px;
+  background-color: rgba(235, 235, 240, 1);
+
+}
+.podzagolovok{
+margin-top: 10px;
+color: rgba(130, 138, 153, 1);
+}
