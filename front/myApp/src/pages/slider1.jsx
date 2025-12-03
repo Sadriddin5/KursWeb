@@ -23,7 +23,7 @@ import ic9 from './imgs/Sec6/ic9.png';
 import ic10 from './imgs/Sec6/ic10.png';
 import logo1 from './imgs/Sec6/logo1.png';
 import logo2 from './imgs/Sec6/logo2.png';
-
+import { Link } from 'react-router-dom'
 // Импорты картинок для второго слайдера
 import lf from './imgs/Sec6/left.png';
 import rg from './imgs/Sec6/rightSl.png';
@@ -99,7 +99,7 @@ export default function Slider1() {
   return (
     <>
       {/* === ПЕРВЫЙ СЛАЙДЕР (секции 3-6) === */}
-      <section className='sec3'>
+      <section className="sec3">
         <div className="blocdata">
           <hr />
           <div className="zagolov">
@@ -140,14 +140,14 @@ export default function Slider1() {
           <div className="itemSec4 it1Sec4">
             <img src={ap2} alt="" /> 
             <div>
-              <h3>Автохимия AG-Tech</h3> 
+              <Link to="Agtech"><h3>Автохимия AG-Tech</h3></Link>
               <p>Для современного мира разбавленное изрядной долей эмпатии, рациональное мышление создаёт предпосылки для поставленных обществом задач.</p>
             </div>
           </div>
           <div className="itemSec4 it2Sec4">
             <img src={ap} alt="" /> 
             <div>
-              <h3>Автохимия AP</h3>      
+               <Link to="chemis"> <h3>Автохимия AP</h3>  </Link>    
               <p>Для современного мира разбавленное изрядной долей эмпатии, рациональное мышление создаёт предпосылки для поставленных обществом задач.</p>
             </div>
           </div>
@@ -213,9 +213,6 @@ export default function Slider1() {
           <div className="logoSec6"> <img src={logo1} alt="" /></div>
         </div>
       </section>
-
-     
-
     </>
   );
 }

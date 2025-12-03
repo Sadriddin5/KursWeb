@@ -20,6 +20,8 @@ import 'swiper/css';
 import 'swiper/css/navigation';
 import 'swiper/css/pagination';
 
+import { BrowserRouter, Routes, Route } from 'react-router-dom'
+import { Link } from 'react-router-dom'
 import { Navigation, Pagination, History } from 'swiper/modules';
 
 
@@ -194,7 +196,7 @@ export default function Slider2(){
                
             </div>
             <div className="butsSec7">
-                <div className='lickSec7'> <hr /> <p>Весь блог</p></div>
+                <div className='lickSec7'> <hr /> <Link to="bloc"><p>Весь блог</p></Link></div>
                 <div className='navsSec7'>
                 <button ref={prevButtonRef} 
           className="custom-prev-button"
