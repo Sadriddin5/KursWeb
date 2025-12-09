@@ -3,6 +3,7 @@ import ap from './imgs/AP3.png';
 import ap2 from './imgs/AGTECH.png';
 import shrields from './imgs/shield.png'
 
+import { Link } from 'react-router-dom'
 import React, { useEffect, useState, useRef } from 'react';
 import phSec8 from './imgs/phSec8.png'
 import axios from "axios";
@@ -66,14 +67,15 @@ export default function Marka(){
             <div className="itemSec4 it1Sec4">
                 <img src={ap2} alt="" /> 
                 <div>
-                    <h3>Автохимия AG-Tech</h3> 
+                      <Link to="Agtech" className="no-underline"><h3>Автохимия AG-Tech</h3></Link>
+
                     <p>Для современного мира разбавленное изрядной долей эмпатии, рациональное мышление создаёт предпосылки для поставленных обществом задач.</p>
                 </div>
             </div>
             <div className="itemSec4 it2Sec4">
                 <img src={ap} alt="" /> 
                 <div>
-                    <h3>Автохимия AP</h3>      
+                          <Link to="chemis" className="no-underline"> <h3>Автохимия AP</h3>  </Link>    
                     <p>Для современного мира разбавленное изрядной долей эмпатии, рациональное мышление создаёт предпосылки для поставленных обществом задач.</p>
                 </div>
             </div>

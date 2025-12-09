@@ -11,13 +11,13 @@ import vk2 from './imgs/vk2.png'
 import vk3 from './imgs/vk3.png'
 import vk4 from './imgs/vk4.png'
 import BigPhTC from './imgs/BigPhTC.png'
-
-import React, { useRef, useState } from 'react';
+import { Link } from 'react-router-dom'
+import React, { useState, useEffect, useRef } from 'react';
 // Import Swiper React components
 import { Swiper, SwiperSlide } from 'swiper/react';
 
 // Import Swiper styles
-import 'swiper/css';
+import 'swiper/css';    
 import 'swiper/css/navigation';
 import 'swiper/css/pagination';
 
@@ -258,7 +258,7 @@ export default function Tec(){
                
             </div>
             <div className="butsSec7">
-                <div className='lickSec7'> <hr /> <p>Весь блог</p></div>
+                <div className='lickSec7'> <hr /><Link to="tec" className="no-underline"> <p>Весь блог</p></Link></div>
                 <div className='navsSec7'>
                 <button ref={prevButtonRef} 
           className="custom-prev-button"

@@ -293,16 +293,16 @@ export default function About(){
            </div>
          </div>
          <div className="sec6Right">
-           <div className="logoSec6"> <img src={logo1} alt="" /></div>
-           <div className="logoSec6"> <img src={logo2} alt="" /></div>
-           <div className="logoSec6"> <img src={logo1} alt="" /></div>
-           <div className="logoSec6"> <img src={logo1} alt="" /></div>
-           <div className="logoSec6"> <img src={logo1} alt="" /></div>
-           <div className="logoSec6"> <img src={logo1} alt="" /></div>
-           <div className="logoSec6"> <img src={logo1} alt="" /></div>
-           <div className="logoSec6"> <img src={logo1} alt="" /></div>
-           <div className="logoSec6"> <img src={logo1} alt="" /></div>
-         </div>
+                  <div className="logoSec6"> <img src={logo2} alt="" /></div>
+                  <div className="logoSec6"> <img src={logo2} alt="" /></div>
+                  <div className="logoSec6"> <img src={logo2} alt="" /></div>
+                  <div className="logoSec6"> <img src={logo2} alt="" /></div>
+                  <div className="logoSec6"> <img src={logo2} alt="" /></div>
+                  <div className="logoSec6"> <img src={logo2} alt="" /></div>
+                  <div className="logoSec6"> <img src={logo2} alt="" /></div>
+                  <div className="logoSec6"> <img src={logo2} alt="" /></div>
+                  <div className="logoSec6"> <img src={logo2} alt="" /></div>
+                </div>
        </section>
          <section className='sec8'>
                    <img src={phSec8} className='photoSec8' alt="" />

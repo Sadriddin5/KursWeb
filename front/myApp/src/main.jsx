@@ -27,8 +27,11 @@ createRoot(document.getElementById('root')).render(
           <Route path="/cont" element={<Cont/>} />
           <Route path="/Agtech" element={<Agtech/>} />
           <Route path="/chemis" element={< Chemis/>} />
-          <Route path="/tec" element={< Tec/>} />
+          <Route path="marka/Agtech" element={<Agtech/>} />
+          <Route path="marka/chemis" element={< Chemis/>} />
+          <Route path="bloc/tec" element={< Tec/>} />
           <Route path="/bloc" element={< Bloc/>} />
+          <Route path="/tec/bloc" element={< Bloc/>} />
       </Routes>
       <Footer/>
     </BrowserRouter>

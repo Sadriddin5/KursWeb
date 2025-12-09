@@ -24,14 +24,12 @@ import ic10 from './imgs/Sec6/ic10.png';
 import logo1 from './imgs/Sec6/logo1.png';
 import logo2 from './imgs/Sec6/logo2.png';
 import { Link } from 'react-router-dom'
-// Импорты картинок для второго слайдера
 import lf from './imgs/Sec6/left.png';
 import rg from './imgs/Sec6/rightSl.png';
 import shrields from './imgs/shield.png';
 import phSec8 from './imgs/phSec8.png';
 import './slider1.css'
 export default function Slider1() {
-  // === ДАННЫЕ ДЛЯ ПЕРВОГО СЛАЙДЕРА ===
   const [data, setData] = useState([]);
   const [error, setError] = useState('');
 
@@ -46,7 +44,6 @@ export default function Slider1() {
       });
   }, []);
 
-  // === ДАННЫЕ ДЛЯ ВТОРОГО СЛАЙДЕРА ===
   const swiperRef = useRef(null);
   const prevButtonRef = useRef(null);
   const nextButtonRef = useRef(null);
@@ -98,7 +95,6 @@ export default function Slider1() {
 
   return (
     <>
-      {/* === ПЕРВЫЙ СЛАЙДЕР (секции 3-6) === */}
       <section className="sec3">
         <div className="blocdata">
           <hr />
@@ -137,17 +133,17 @@ export default function Slider1() {
           <h2>СОБСТВЕННЫЕ ТОРГОВЫЕ МАРКИ</h2>
         </div>
         <div className="sec4Main">
-          <div className="itemSec4 it1Sec4">
+          <div className="itemSec4 ">
             <img src={ap2} alt="" /> 
             <div>
-              <Link to="Agtech"><h3>Автохимия AG-Tech</h3></Link>
+              <Link to="Agtech" className="no-underline"><h3>Автохимия AG-Tech</h3></Link>
               <p>Для современного мира разбавленное изрядной долей эмпатии, рациональное мышление создаёт предпосылки для поставленных обществом задач.</p>
             </div>
           </div>
-          <div className="itemSec4 it2Sec4">
+          <div className="itemSec4 ">
             <img src={ap} alt="" /> 
             <div>
-               <Link to="chemis"> <h3>Автохимия AP</h3>  </Link>    
+               <Link to="chemis" className="no-underline"> <h3>Автохимия AP</h3>  </Link>    
               <p>Для современного мира разбавленное изрядной долей эмпатии, рациональное мышление создаёт предпосылки для поставленных обществом задач.</p>
             </div>
           </div>
@@ -176,7 +172,7 @@ export default function Slider1() {
             значительной степени обусловливает важность дальнейших 
             направлений развития.
           </p>
-          <div className="aboutCompany"><hr /> Подробнее о компании</div>
+          <div className="aboutCompany"><hr /> <Link className="no-underline" to="about">Подробнее о компании</Link></div>
         </div>
       </section>
 
@@ -202,15 +198,15 @@ export default function Slider1() {
           </div>
         </div>
         <div className="sec6Right">
-          <div className="logoSec6"> <img src={logo1} alt="" /></div>
           <div className="logoSec6"> <img src={logo2} alt="" /></div>
-          <div className="logoSec6"> <img src={logo1} alt="" /></div>
-          <div className="logoSec6"> <img src={logo1} alt="" /></div>
-          <div className="logoSec6"> <img src={logo1} alt="" /></div>
-          <div className="logoSec6"> <img src={logo1} alt="" /></div>
-          <div className="logoSec6"> <img src={logo1} alt="" /></div>
-          <div className="logoSec6"> <img src={logo1} alt="" /></div>
-          <div className="logoSec6"> <img src={logo1} alt="" /></div>
+          <div className="logoSec6"> <img src={logo2} alt="" /></div>
+          <div className="logoSec6"> <img src={logo2} alt="" /></div>
+          <div className="logoSec6"> <img src={logo2} alt="" /></div>
+          <div className="logoSec6"> <img src={logo2} alt="" /></div>
+          <div className="logoSec6"> <img src={logo2} alt="" /></div>
+          <div className="logoSec6"> <img src={logo2} alt="" /></div>
+          <div className="logoSec6"> <img src={logo2} alt="" /></div>
+          <div className="logoSec6"> <img src={logo2} alt="" /></div>
         </div>
       </section>
     </>

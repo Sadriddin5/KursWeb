@@ -20,12 +20,15 @@ export default function Header(){
                   <Link to="contrakt">Контрактное производство</Link>
                   <Link to="marka">Собственные торговые марки</Link>
                   <Link to="cont">Контакты</Link>
+                 
                 </div>
                 <div className="number"><img src={phone} alt="" /> <p>+7 (499) 686-10-14</p></div>
               </div>
-              <div className="getConsul">
+              <button className='getConsul'>
                 <p>Получить консультацию</p>
-              </div>
+              </button>
+               
+           
             </header>
         </>
     )

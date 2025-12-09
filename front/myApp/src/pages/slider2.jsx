@@ -99,7 +99,6 @@ export default function Slider2(){
         className="mySwiper"
         onSwiper={(swiper) => {
           swiperRef.current = swiper;
-          // Обновляем навигацию после инициализации Swiper
           swiper.params.navigation.prevEl = prevButtonRef.current;
           swiper.params.navigation.nextEl = nextButtonRef.current;
           swiper.navigation.init();
@@ -196,7 +195,7 @@ export default function Slider2(){
                
             </div>
             <div className="butsSec7">
-                <div className='lickSec7'> <hr /> <Link to="bloc"><p>Весь блог</p></Link></div>
+                <div className='lickSec7'> <hr /> <Link to="bloc" className="no-underline"><p>Весь блог</p></Link></div>
                 <div className='navsSec7'>
                 <button ref={prevButtonRef} 
           className="custom-prev-button"

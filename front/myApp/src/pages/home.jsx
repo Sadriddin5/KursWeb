@@ -45,10 +45,12 @@ function Home() {
         Высокий уровень вовлечения представителей целевой аудитории является четким доказательством простого факта: высококачественный прототип будущего проекта напрямую зависит от анализа существующих паттернов поведения.
       </p>
     </div>
-    <div className="about">
-      <p>Подробнее о компании</p>
+    <button className='about'>
+ <p>Подробнее о компании</p>
+    </button>
+     
     </div>
-  </div>
+  
   <footer>
     <ul>
       <li className='li1'>
@@ -74,8 +76,9 @@ function Home() {
     </ul>
   </footer>
    </section>
-   <section className='sec2'>
-      <div className="block2">
+   <section className='sec2big'>
+     <div className='sec2'>
+       <div className="block2">
        <div className="scheme"> <hr className='tire' /><p>Схема работы</p></div>
         <ul className='kortages'>
           <li><p></p> <div className="nums"><h2>01</h2>  <hr/></div>     <p className='zagalovok'>Знакомство</p>          <p className=' podzagolovok'>Безусловно, сплочённость команды профессионалов позволяет оценить значение форм воздействия.                            </p></li>
@@ -84,6 +87,8 @@ function Home() {
           <li><p></p> <div className="nums"><h2>04</h2>      <hr/></div> <p className='zagalovok'>Доставка</p>            <p className=' podzagolovok'>В частности, экономическая повестка сегодняшнего дня говорит о возможностях приоритизации разума над эмоциями.      </p>    </li>
         </ul>
       </div>
+
+     </div>
     </section>
       <Slider1/>
       <Slider2/>

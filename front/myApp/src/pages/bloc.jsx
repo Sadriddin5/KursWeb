@@ -2,6 +2,8 @@ import shrields from './imgs/shield.png'
 import phSec8 from './imgs/phSec8.png'
 import axios from 'axios';
 import React, { useRef, useState } from 'react';
+
+import { Link } from 'react-router-dom'
 import './bloc.css'
 export default function Bloc(){
     
@@ -58,10 +60,13 @@ export default function Bloc(){
         </div>
         <div className="blocs">
             <div className="b1">  <div className="textSec7">
-                        <h3>
+                 <Link to="tec" className="no-underline">
+                  <h3>
                             Современная 
                             методология разработки одухотворила всех причастных
                         </h3>
+                 </Link>
+                       
                         <p>Действия представителей оппозиции,
                          превозмогая сложившуюся непростую экономическую
                         ситуацию, в равной степени предоставлены...</p>
@@ -74,11 +79,14 @@ export default function Bloc(){
                             независимые элементы. Безусловно, 
                             высокотехнологичная...</p>
                     </div></div>
-                     <div className="b1">  <div className="textSec7">
-                        <h3>
+                    <div className="b1">  <div className="textSec7">
+                 <Link to="tec" className="no-underline">
+                  <h3>
                             Современная 
                             методология разработки одухотворила всех причастных
                         </h3>
+                 </Link>
+                       
                         <p>Действия представителей оппозиции,
                          превозмогая сложившуюся непростую экономическую
                         ситуацию, в равной степени предоставлены...</p>
@@ -90,11 +98,15 @@ export default function Bloc(){
                             процесса функционально разнесены на 
                             независимые элементы. Безусловно, 
                             высокотехнологичная...</p>
-                    </div></div> <div className="b1">  <div className="textSec7">
-                        <h3>
+                    </div></div>
+                    <div className="b1">  <div className="textSec7">
+                 <Link to="tec" className="no-underline">
+                  <h3>
                             Современная 
                             методология разработки одухотворила всех причастных
                         </h3>
+                 </Link>
+                       
                         <p>Действия представителей оппозиции,
                          превозмогая сложившуюся непростую экономическую
                         ситуацию, в равной степени предоставлены...</p>
@@ -106,11 +118,15 @@ export default function Bloc(){
                             процесса функционально разнесены на 
                             независимые элементы. Безусловно, 
                             высокотехнологичная...</p>
-                    </div></div> <div className="b1">  <div className="textSec7">
-                        <h3>
+                    </div></div>
+                    <div className="b1">  <div className="textSec7">
+                 <Link to="tec" className="no-underline">
+                  <h3>
                             Современная 
                             методология разработки одухотворила всех причастных
                         </h3>
+                 </Link>
+                       
                         <p>Действия представителей оппозиции,
                          превозмогая сложившуюся непростую экономическую
                         ситуацию, в равной степени предоставлены...</p>
@@ -122,11 +138,15 @@ export default function Bloc(){
                             процесса функционально разнесены на 
                             независимые элементы. Безусловно, 
                             высокотехнологичная...</p>
-                    </div></div> <div className="b1">  <div className="textSec7">
-                        <h3>
+                    </div></div>
+                    <div className="b1">  <div className="textSec7">
+                 <Link to="tec" className="no-underline">
+                  <h3>
                             Современная 
                             методология разработки одухотворила всех причастных
                         </h3>
+                 </Link>
+                       
                         <p>Действия представителей оппозиции,
                          превозмогая сложившуюся непростую экономическую
                         ситуацию, в равной степени предоставлены...</p>

@@ -5,16 +5,13 @@ const bcrypt = require("bcryptjs")
 const PORT = process.env.PORT || 3000
 const app = express()
 
-// Исправляем CORS настройки
 const corsOptions = {
-    origin: ["http://localhost:5173", "http://localhost:5174"], // добавляем оба порта
+    origin: ["http://localhost:5173", "http://localhost:5174"], 
     credentials: true
 }
 
 app.use(cors(corsOptions))
 app.use(express.json())
-
-// Существующий маршрут (оставляем как есть)
 app.get("/table1", async (req, res) => {
     try {
         const addToods = await pool.query("SELECT * FROM table1")
@@ -26,7 +23,6 @@ app.get("/table1", async (req, res) => {
     }
 })
 
-// НОВЫЙ маршрут для добавления заявки
 app.post("/applications", async (req, res) => {
     try {
         const { name, phone } = req.body
